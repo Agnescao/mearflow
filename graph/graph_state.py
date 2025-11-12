@@ -11,6 +11,7 @@ class AgentState(TypedDict):
     messages: Annotated[list[BaseMessage],add_messages]
     question: str = Field(..., description="问题")
     documents : list[str] = Field(..., description="文档")
+    max_transfor_count: int = Field(..., description="最大转换次数") #
 
 
 
